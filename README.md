@@ -30,9 +30,9 @@ It features elegant job cards, smooth hover animations, and a clean professional
 
 ---
 
-## 🧭 How to Run Locally
+##  How to Run Locally
 
-Follow these steps to run this project on your local system 👇
+Follow these steps to run this project on your local system 
 
 ```bash
 # Clone the repository
