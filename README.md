@@ -1,22 +1,22 @@
-# 🧑‍💻 React Job Listing App
+#  React Job Listing App
 
 A modern and responsive **Job Board UI** built with **React** that showcases job openings from top tech companies like Google, Meta, Amazon, Apple, Microsoft, and Netflix.  
 It features elegant job cards, smooth hover animations, and a clean professional design.
 
 ---
 
-## 🚀 Features
+## Features
 
-- 🖼️ Job cards with company logos, titles, and details  
-- ⚡ Built using **React (Vite)** for fast performance  
-- 💅 Styled with **CSS** for a neat and simple layout  
-- 🎯 Hover animations and interactive UI  
-- 🌍 Showcases FAANG and top tech company job openings  
-- 📱 Responsive layout that works across devices
+-  Job cards with company logos, titles, and details  
+-  Built using **React (Vite)** for fast performance  
+-  Styled with **CSS** for a neat and simple layout  
+-  Hover animations and interactive UI  
+-  Showcases FAANG and top tech company job openings  
+-  Responsive layout that works across devices
 
 ---
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 | Technology | Description |
 |-------------|-------------|
